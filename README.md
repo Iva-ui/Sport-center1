@@ -57,5 +57,6 @@ Student Name: Iva Kviriashvili
 
 Student ID: [GH1060255]
 
-GitHub Repository: [Add repository link]
+GitHub Repository: https://github.com/Iva-ui/Sport-center1
+
 
