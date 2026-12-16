@@ -2,54 +2,15 @@
 
 ## About the Project
 
-I built this Python program to help a sports centre receptionist manage memberships and weekly fitness classes.
+I made this python program to help run a sports centre. It keeps track of memberships and weekly classes. The main thing I wanted to fix was what happens with waiting lists when a class fills up. If someone cancels the system moves the first person from the queue and updates the records.
 
-The main problem I wanted to solve was what happens when a full class has a waiting list. If someone cancels, the program gives the place to the first person in the queue and updates both booking records.
+It can register members and handle student or staff or public types. Fees get calculated along with expiry dates. Classes can be added and the timetable shows by day. Booking has checks for expired memberships or duplicates. You can see the list and who is waiting. Everything saves to csv files. There are reports for occupancy and renewals and monthly income. The last ten log entries can be reviewed.
 
-## Project Features
+Python 3.9 is needed along with a terminal. Only standard library stuff is used. To start you download the folder and open main.py in the terminal. Type a menu number and press enter. Zero exits. First time around you register someone with option three and add a class with eight. Keep the ids it gives. Then option five lets you book using those.
 
-- Register members and renew student, staff and public memberships.
-- Calculate membership fees and expiry dates.
-- Add classes and view the weekly timetable by day and time.
-- Book and cancel places, with checks for expired memberships and duplicate bookings.
-- View the class list and see who is waiting for a place.
-- Save members, classes and bookings in CSV files.
-- Generate reports showing class occupancy, upcoming renewals and estimated monthly income.
-- Review the ten most recent activity log entries.
+There is also a demo mode with python main.py --demo. Sample data loads and cleans up after. The project folder has main.py at the top. The sportscentre part holds the menu and rules and file stuff. Data holds the csvs and log. Reports folder shows up later. Tests are in another file. I think the design notes explain most of it but maybe not every part.
 
-## Requirements
-
-- Python 3.9 or newer.
-- A terminal, such as the one built into VS Code.
-
-The project uses only the Python standard library.
-
-## How to Run
-
-1. Download and extract the project folder.
-2. Open a terminal in the folder containing `main.py`.
-3. Run `python main.py`.
-4. Enter a menu number and press Enter. Choose `0` to exit.
-
-On the first run, choose `3` to register a member and `8` to add a class. Keep the two IDs the program gives you. Choose `5` and enter those IDs to make your first booking.
-
-To try the program with sample data, run `python main.py --demo`. On Windows, you can use `py` instead of `python`.
-
-## Project Structure
-
-- `main.py` – Starts the program in normal or demo mode.
-- `sportscentre/` – Contains the menu, booking rules, membership calculations and file handling.
-- `data/` – Stores the CSV files and activity log.
-- `reports/` – Appears when you save your first report with option `9`.
-- `test_sports_centre.py` – Contains the 20 automated tests.
-- [Project report](SportsCentre-Report-Revised.docx) – Explains the design, code and test results.
-
-## Notes
-
-- The demo uses fictional members and clears its temporary files when you exit.
-- In the demo, Ana has the only place in Spin. Use option `5` to book Ben (`M1002`) into Spin (`C101`) and answer `y` to join the waiting list. Then use option `6` to cancel Ana’s booking (`M1001`, `C101`). Option `7` should now show Ben as the only person booked.
-- A membership month counts as 30 days. A class booking repeats weekly until cancelled.
-- Run `python -m unittest -v` from the project folder to check all 20 tests.
+A month counts as thirty days for memberships. Classes repeat each week until cancelled. Running the tests checks everything. Some parts feel a bit messy when you look at the waiting list logic.
 
 ## Student Information
 
