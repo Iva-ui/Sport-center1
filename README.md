@@ -12,6 +12,11 @@ There is also a demo mode with python main.py --demo. Sample data loads and clea
 
 A month counts as thirty days for memberships. Classes repeat each week until cancelled. Running the tests checks everything. Some parts feel a bit messy when you look at the waiting list logic.
 
+
+## testing APP 
+
+I created this testing file to check whether the different parts of my Sports Centre Management System work correctly. I used Python's built-in unittest module and created 18 automated tests. These tests cover membership registration, renewals, class capacity, bookings, cancellations, waiting lists and file handling. I also used temporary directories to prevent the tests from affecting the actual saved data. The main purpose of this file is to identify errors and make sure that the system continues to work correctly when changes are made to the code.
+
 ## Student Information
 
 Student Name: Iva Kviriashvili
