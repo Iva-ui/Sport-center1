@@ -15,7 +15,9 @@ A month counts as thirty days for memberships. Classes repeat each week until ca
 
 ## testing APP 
 
-I created this testing file to check whether the different parts of my Sports Centre Management System work correctly. I used Python's built-in unittest module and created 18 automated tests. These tests cover membership registration, renewals, class capacity, bookings, cancellations, waiting lists and file handling. I also used temporary directories to prevent the tests from affecting the actual saved data. The main purpose of this file is to identify errors and make sure that the system continues to work correctly when changes are made to the code.
+I made this file to test out my Sports Centre Management System and see if the different parts were working right. I went with Python's unittest module and ended up with 18 tests in total. They cover things like membership sign ups and renewals along with class capacity checks. Bookings and cancellations are included too as well as waiting lists and file stuff. 
+
+Temporary directories came in handy so nothing would mess with the real saved data. I think the main idea was to spot errors early and keep the system stable after any code changes. It seems like it might help with future updates but I am not totally sure how far it goes with edge cases. Some parts felt a bit repetitive when I was putting it together.
 
 ## Student Information
 
